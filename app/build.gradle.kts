@@ -23,7 +23,7 @@ android {
     defaultConfig {
         applicationId = "io.github.kitswas.virtualgamepadmobile"
         // Defines the minimum API level required to run the app.
-        minSdk = 26
+        minSdk = 24
         // Specifies the API level used to test the app.
         targetSdk = 34
         versionCode = 11
